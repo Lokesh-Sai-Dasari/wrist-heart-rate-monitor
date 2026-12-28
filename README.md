@@ -2,8 +2,6 @@
 
 A watch measures heart rate by shining light on the skin and watching how much comes back. The trouble is that a moving arm changes the light more than a heartbeat does. This project streams recordings from a real wrist sensor through a simulated wireless link, removes the arm's movement, and compares the result with a chest ECG worn at the same time.
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ## What it found, on people the settings were not chosen on
 
 Average difference from the chest sensor, in beats a minute:
